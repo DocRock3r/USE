@@ -89,7 +89,7 @@ case $choice in
     sudo apt-get update
     echo "Done"
     echo "Installing updates..."
-    sudo apt-get upgrade -y
+    sudo apt-get upgrade --with-new-pkgs -y
     echo "Done"
     echo "Cleaning up unused packages..."
     sudo apt-get autoremove -y
