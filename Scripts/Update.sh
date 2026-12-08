@@ -2,5 +2,5 @@
 
 
 sudo apt update
-sudo apt upgrade -y
+sudo apt upgrade --with-new-pkgs -y
 sudo apt autoremove -y
